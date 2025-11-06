@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* Define CSS variables for fonts */
+  :root {
+    --font-inter: 'Inter', sans-serif;
+    --font-merriweather: 'Merriweather', serif;
+  }
+
+  /* Apply base styles to the body */
+  body {
+    @apply bg-slate-50 text-text-primary antialiased;
+  }
+
+  /* Apply serif font to headings for a classic feel */
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+@layer components {
+  /* A custom container class for consistent horizontal padding and max-width */
+  .container-custom {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "اکوسیستم ادبیات",
+  "short_name": "پلتفرم ادبیات",
+  "description": "بستری مدرن برای خلق، اکتشاف و تعامل با دنیای روایت.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0284c7",
+  "icons": [
+    {
+      "src": "/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
